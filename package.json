@@ -1,0 +1,1 @@
+{"name":"last-survivor","private":true,"type":"commonjs","engines":{"node":">=22.13"},"scripts":{"start":"node server.js","test":"node test/test.js"},"dependencies":{"ws":"^8.18.0"}}
